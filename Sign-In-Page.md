@@ -1,0 +1,3 @@
+# Usage
+
+The sign in page allows students to sign in with their EID and password. If they do not have one, they will be able to do so via the "Register" button next to the "Sign In" button. Having an account will allow students to access more features of the site such as the ability to place themselves on the walkin waitlist and the ability to make appointments with their preferred advisor via the web interface.
