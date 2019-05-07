@@ -1,7 +1,17 @@
-Welcome to the sp19-me369p-meaao wiki!
+# MEAAO Wiki
 
-# Intro
+>Released under the [MIT License](./LICENSE.txt).  
+>Copyright &copy; 2019 Andrew Gu, Annie Tsai, Kyle Petryszak
 
-The Mechanical Engineering Academic Advising Office home page provides introductory information and navigation points for the rest of the site.
+**Institution:** The University of Texas at Austin  
+**Semester:** Spring 2019  
+**Course:** M E 369P #18169 (Application Programming for Engineers)  
+**Professor:** Mitchell Pryor  
+**Team Members:** Andrew Gu, Annie Tsai, Kyle Petryszak  
+**Assignment:** Final Project
 
-Additional welcome material is placed here such as the "Welcome to Texas Engineering" video, and the [Resources](https://meaao.herokuapp.com/resources/) button on the main page will link students to a curated list of links that are useful to ME students.
+## Introduction
+
+>The Mechanical Engineering Academic Advising Office home page provides introductory information and navigation points for the rest of the site.
+
+>Additional welcome material is placed here such as the "Welcome to Texas Engineering" video, and the [Resources](https://meaao.herokuapp.com/resources/) button on the main page will link students to a curated list of links that are useful to ME students.
