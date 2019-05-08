@@ -1,6 +1,7 @@
+# M E 369P - MEAAO
 [Home](./home)
 
-Pages
+## Pages
 
 - [Advisors](./Advisors-Page)
 - [Walk-Ins](./Walkins-Page)
@@ -11,7 +12,7 @@ Pages
 - [Sign In](./Sign-In-Page)
 - [Register](./Register-Page)
 
-Models
+## Models
 
 - [Contact](./Contact-Model)
 - [Walkin](./Walkin-Model)
