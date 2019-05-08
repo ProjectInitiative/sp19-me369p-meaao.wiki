@@ -1,6 +1,8 @@
-# Usage
+# Advisors Page
 
-The advisors page provides a list of advisors that students can contact directly. 
+The "Advisors" page can be accessed by clicking on "Advisors" in the navigation bar.
+
+This page provides a list of advisors that students can contact directly. 
 
 ## Information Provided
 
