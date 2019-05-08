@@ -33,7 +33,7 @@ The user may view and update the email address associated with their account. Th
 
 The user may view and update the password used to authenticate with their account.
 
->**Note:** This password is only for this site, and should not be the same as the user's password for Universit systems.
+>**Note:** This password is only for this site, and should not be the same as the user's password for University systems.
 
 | Field | Description | Type | Max Length |
 | --- | --- | --- | --- |
