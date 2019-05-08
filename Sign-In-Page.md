@@ -6,7 +6,7 @@ The "Sign In" page can be accessed by clicking on "Sign In" from the navigation 
 
 | Field | Description | Type | Max Length |
 | --- | --- | --- | --- |
-| EID | The user's website account EID | text | 255 |
+| EID | The user's website account EID | text | n/a |
 
 ## Password
 
