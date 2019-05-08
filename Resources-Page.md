@@ -36,7 +36,7 @@ Links for student well being and opportunities
 
 - FIGs
   - Freshman Interest Groups
- - A set of classes that freshman can take together so they build strong group study habits out of the starting gate
+  - A set of classes that freshman can take together so they build strong group study habits out of the starting gate
 - Tutoring services
   - Services for students to get help in math, science, and engineering courses
 - Physical and Mental Health
