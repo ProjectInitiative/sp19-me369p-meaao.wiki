@@ -1,5 +1,5 @@
 # Resources Page
-The "Resources" page can be accessed by clicking on "Resources" from the navigation bar, or by clicking the "Resources" on the "Home" page. 
+The "Resources" page can be accessed by clicking on "Resources" in the navigation bar, or by clicking the "Resources" on the "Home" page. 
 
 This page provides a curated list of useful links that are essential to students' success. These links are scattered all throughout the UT web system, and this page aims to keep everything in one place. 
 
