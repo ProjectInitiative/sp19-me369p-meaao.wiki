@@ -12,6 +12,6 @@
 
 ## Introduction
 
->The Mechanical Engineering Academic Advising Office home page provides introductory information and navigation points for the rest of the site.
+The Mechanical Engineering Academic Advising Office home page provides introductory information and navigation points for the rest of the site.
 
->Additional welcome material is placed here such as the "Welcome to Texas Engineering" video, and the [Resources](https://meaao.herokuapp.com/resources/) button on the main page will link students to a curated list of links that are useful to ME students.
+Additional welcome material is placed here such as the "Welcome to Texas Engineering" video, and a featured link to the [Resources](https://meaao.herokuapp.com/resources/) page on the main page that will link students to a curated list of links that are useful to all students in mechanical engineering.
