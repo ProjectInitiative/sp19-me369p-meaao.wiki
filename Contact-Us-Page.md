@@ -1,5 +1,52 @@
-# Usage
+# Contact Us Page
 
->An interface to send the advising office a message detailing the situation in which they need assistance. The message is saved to the database where the advising staff will be able to view all messages directly.
+The "Contact Us" page can be accessed by authenticated and unauthenticated users by clicking on "Contact Us" from the navigation bar. 
 
->If a student is signed in, all of the identification information is automatically filled into the form (i.e. EID, Name, Email). Once all the required fields are filled out, a student may hit the submit button and the website will store the information from the form into the database for the advisors to review.
+This page is used for sending information to the advising team and the front desk. 
+
+>**Note:** A user does not need to enter their Name or EID if the user is logged into the website as the site will pull that information from the user's account information.
+
+## Recipient
+
+The user may specify if the message is going to be available for all advising office staff, or only the advisors specifically.
+
+| Field | Description | Type | Max Length |
+| --- | --- | --- | --- |
+| Recipient | The user's preferred recipient | Dropdown | n/a |
+
+## Name
+
+The user's name that will be seen by the recipient(s).
+
+>**Note:** If a user is signed in, this field will not be visible.
+
+| Field | Description | Type | Max Length |
+| --- | --- | --- | --- |
+| Name | The user's full name | text | 255 |
+
+## EID
+
+The user's EID that will be seen by the recipient(s).
+
+>**Note:** If a user is signed in, this field will not be visible.
+
+| Field | Description | Type | Max Length |
+| --- | --- | --- | --- |
+| EID | The user's EID | text | 255 |
+
+## Email
+
+The user's email that will be seen by the recipient(s), and used to send a reply.
+
+| Field | Description | Type | Max Length |
+| --- | --- | --- | --- |
+| Email | The user's preferred email | text | 255 |
+
+## Message
+
+The user's message that will be seen by the recipient(s).
+
+| Field | Description | Type | Max Length |
+| --- | --- | --- | --- |
+| Message | The user's message | text | none |
+
