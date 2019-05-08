@@ -1,6 +1,6 @@
 # Contact Us Page
 
-The "Contact Us" page can be accessed by authenticated and unauthenticated users by clicking on "Contact Us" from the navigation bar. 
+The "Contact Us" page can be accessed by authenticated and unauthenticated users by clicking on "Contact Us" in the navigation bar. 
 
 This page is used for sending information to the advising team and the front desk. 
 
