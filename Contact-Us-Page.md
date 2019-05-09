@@ -12,7 +12,7 @@ The user may specify if the message is going to be available for all advising of
 
 | Field | Description | Type | Max Length |
 | --- | --- | --- | --- |
-| Recipient | The user's preferred recipient | Dropdown | n/a |
+| Recipient | The user's preferred recipient | select | n/a |
 
 ## Name
 
@@ -40,7 +40,7 @@ The user's email that will be seen by the recipient(s), and used to send a reply
 
 | Field | Description | Type | Max Length |
 | --- | --- | --- | --- |
-| Email | The user's preferred email | text | 255 |
+| Email | The user's preferred email | email | 255 |
 
 ## Message
 
