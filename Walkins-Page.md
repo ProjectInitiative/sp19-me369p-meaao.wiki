@@ -37,6 +37,6 @@ Resets all input fields on the screen.
 >**Note:** Only advisors and student workers can view the whole table, students will only be able to see their own position, which advisor they have specified, the comments they left, and the delete button.
 
 | Position | Student | Advisor | Comments | Actions |
-| --- | --- | --- | --- | 
+| --- | --- | --- | --- | --- |
 | Position of a student in line | Full student name | Student's preferred advisor | Any comments that the student left regarding their visit | Take button, Delete button, Position manipulator | 
 
