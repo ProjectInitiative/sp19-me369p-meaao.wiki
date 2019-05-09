@@ -10,7 +10,7 @@ This page is used for creating a new website account for a user.
 
 | Field | Description | Type | Max Length |
 | --- | --- | --- | --- |
-| EID | The user's website account EID | text | n/a |
+| EID | The user's website account EID | text | 150 |
 
 ## Email
 
